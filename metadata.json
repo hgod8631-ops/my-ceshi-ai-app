@@ -1,0 +1,7 @@
+{
+  "name": "易道文化 - 传统智慧 AI 咨询",
+  "description": "yidaowh.xyz 官方平台：融合国学智慧与现代心理学的深度 AI 咨询空间。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
